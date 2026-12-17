@@ -60,18 +60,4 @@ Plataforma web **SaaS multi-tenant** que automatiza la gestión de cobranzas y l
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
----
 
-## 📌 Actualmente
-
-- 🔭 Desarrollando **Kartera**, mi proyecto final de carrera
-- 🧪 Automatizando pruebas end-to-end con **Cypress** y **Selenium**
-- 🌱 Profundizando en **Spring Boot**, **.NET** y **React**
-- 💬 Hablo español (nativo) e inglés (avanzado, Cambridge FCE)
-
----
-
-## 📊 Estadísticas
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=FacuSagasti&show_icons=true&hide_border=true&locale=es)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=FacuSagasti&layout=compact&hide_border=true&locale=es)
