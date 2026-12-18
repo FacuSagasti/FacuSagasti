@@ -55,43 +55,15 @@ public class FacundoSagasti {
   <img src="https://img.shields.io/badge/Scrum-24292f?style=flat-square" alt="Scrum"/>
 </p>
 
-<!-- ===================== QA ===================== -->
-## 🧪 Mi enfoque de calidad
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Probar temprano**
-
-Casos de prueba desde el análisis de requerimientos, no al final. Un bug encontrado en el diseño cuesta mucho menos que en producción.
-
-</td>
-<td width="33%" valign="top">
-
-**Automatizar lo repetitivo**
-
-Regresiones end-to-end con Cypress y Selenium, y pruebas de APIs con Postman, para que el equipo libere con confianza.
-
-</td>
-<td width="33%" valign="top">
-
-**Código que se entiende**
-
-Revisión de código, nombres claros y datos validados con SQL. Lo que se lee fácil se mantiene fácil.
-
-</td>
-</tr>
-</table>
 
 <!-- ===================== NOW ===================== -->
-## 📌 En este momento
+## 📌 Actualmente
 
 - 🎓 Cursando el proyecto final de Analista en TI en la Universidad ORT Uruguay
-- 🧪 Automatizando pruebas end-to-end con **Cypress** y **Selenium**
-- 🌱 Profundizando en **Spring Boot**, **.NET** y **React**
+- 🧪 Automatizando pruebas end-to-end con **Cypress** y **Playwright**, auditores de código sobre buenas practicas, seguridad y mantenibilidad
+- 🌱 Diseñando casos de prueba, funcionales, no funcionales, de regresión, UX/UI, UAT y sobre bases de datos 
 - 💬 Español nativo · Inglés avanzado (Cambridge FCE, cursando CPE)
-- 🤝 Abierto a oportunidades como **Desarrollador Jr.** (backend, .NET o Java)
+- 🤝 Abierto a oportunidades como para crecer como profesional 
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
