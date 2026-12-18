@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://facusagasti.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=2800&pause=900&color=8B949E&center=true&vCenter=true&width=640&lines=Construyo+software+pensando+en+c%C3%B3mo+se+rompe;Java+%C2%B7+Spring+Boot+%C2%B7+.NET+%C2%B7+React+%C2%B7+SQL;Automatizaci%C3%B3n+E2E+con+Cypress+y+Selenium;Buscando+mi+primera+posici%C3%B3n+como+dev" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=2800&pause=900&color=8B949E&center=true&vCenter=true&width=640&lines=Construyo+software+pensando+en+c%C3%B3mo+se+rompe;Java+%C2%B7+Spring+Boot+%C2%B7+.NET+%C2%B7+React+%C2%B7+SQL;Automatizaci%C3%B3n+E2E+con+Cypress+y+Playwright;Buscando+mi+primera+posici%C3%B3n+como+dev" alt="Typing SVG" />
   </a>
 </p>
 
